@@ -11,13 +11,14 @@ This PCB is designed to offer most of the functionality that the device offers, 
 
 ### Images
 
-![image](https://user-images.githubusercontent.com/884834/123553683-003fd800-d77d-11eb-9ecb-b90e794388ec.png)
-
-![20210907_161729](https://user-images.githubusercontent.com/884834/132360736-ee1d62ed-7840-4739-87ed-c8730edc463d.jpg)
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/884834/123553683-003fd800-d77d-11eb-9ecb-b90e794388ec.png" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/132360736-ee1d62ed-7840-4739-87ed-c8730edc463d.jpg" width="750">
+</p>
 
 ### Schematic, Layout and Gerbers
 
-As the v1.3x is done, but not yet tested, I have removed the links to the gerber and schematic until it is tested. 
+As the v1.3x is done, but not yet tested, I have removed the links to the gerber and schematic until it is tested. Unfortunately, I have needed a few iterations to get this right.
 
 ### Bill of Materials
 ### Build instructions
