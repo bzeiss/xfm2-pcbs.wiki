@@ -8,7 +8,7 @@ Be smart. Don't just trust the stuff I offer for download here. Take a look at t
 
 Feedback is always very welcome 😄 Feel free to ask question in the [discussions](https://github.com/bzeiss/xfm2-pcbs/discussions).
 
-# PCBs
+# Projects
 
 * [[XFM2/XVA1 Basic PCB|XFM2 XVA1 Basic PCB]]
 * [[XFM2/XVA1 Extended PCB|XFM2 XVA1 Extended PCB]]
