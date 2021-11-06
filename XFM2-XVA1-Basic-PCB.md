@@ -24,4 +24,4 @@ Please know what you are doing when you intend to use this.
 
 ### Where can I get this?
 
-This board is DIY. It uses only through-hole components and is reasonably easy to solder even for beginners.
+This board is open-source and DIY. It uses only through-hole components and is reasonably easy to solder even for beginners.
