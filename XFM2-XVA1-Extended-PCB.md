@@ -12,8 +12,8 @@ This PCB is designed to offer most of the functionality that the device offers, 
 ### Images
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/884834/123553683-003fd800-d77d-11eb-9ecb-b90e794388ec.png" width="750">
-  <img src="https://user-images.githubusercontent.com/884834/132360736-ee1d62ed-7840-4739-87ed-c8730edc463d.jpg" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/140623214-df9f1d61-81f2-4ecd-aec4-3d3586261ad3.jpg" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/140623217-1e14e422-044b-43ac-a0f1-fd17ef3c7a8a.jpg" width="750">
 </p>
 
 ### Schematic, Layout and Gerbers
