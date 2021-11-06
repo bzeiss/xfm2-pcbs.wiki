@@ -6,7 +6,7 @@ I tinker with electronics, release stuff when I feel like it and I make it publi
 
 Be smart. Don't just trust the stuff I offer for download here. Take a look at the schematic and the PCB design beforehand and be sure not to solder the Digilent CMOD A7 and possibly also the DAC directly onto the PCB, but use sockets so that you can always dismiss the PCB if you like to do something different with those more expensive components, if someone else made a better PCB or if there is a problem on the PCB that I'm not aware of.
 
-Feedback is always very welcome 😄 Feel free to ask question in the [discussions](https://github.com/bzeiss/synth-pcbs/discussions).
+Feedback is always very welcome 😄 Feel free to ask question in the [discussions](https://github.com/bzeiss/xfm2-pcbs/discussions).
 
 # PCBs
 
