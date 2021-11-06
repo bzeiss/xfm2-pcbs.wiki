@@ -12,4 +12,5 @@ Feedback is always very welcome 😄 Feel free to ask question in the [discussio
 
 * [[XFM2/XVA1 Basic PCB|XFM2 XVA1 Basic PCB]]
 * [[XFM2/XVA1 Extended PCB|XFM2 XVA1 Extended PCB]]
+* [[XFM2 XVA1 Front Panel Board|XFM2 XVA1 Front Panel Board]]
 
