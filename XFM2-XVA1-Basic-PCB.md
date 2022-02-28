@@ -1,3 +1,5 @@
+_Please read the [disclaimer](https://github.com/bzeiss/xfm2-pcbs/wiki) before consdering to use this._
+
 This PCB is essentially a hacked together PCB version of the original XFM2 schematic with some added pins for spdif, uart, led's and so on. It's essentially something for those of us who want something slightly nicer than a soldered perfboard and who don't want to do the wiring by hand.
 
 ### Images
