@@ -1,5 +1,7 @@
 **Work in Progress**
 
+_Please read the [disclaimer](https://github.com/bzeiss/xfm2-pcbs/wiki) before consdering to use this._
+
 This PCB is designed to be plugged into the pin breakout connector of the [[XFM2/XVA1 Extended PCB|XFM2-XVA1-Extended-PCB]]. It is designed to be similar to the old Yamaha TG/EX5R front panels and uses the ERM24064 as a display while powered by an Atmega 2560 microprocessor with Arduino bootloader.
 
 ### Images
