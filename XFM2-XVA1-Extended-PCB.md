@@ -1,5 +1,7 @@
 **Work in Progress**
 
+_Please read the [disclaimer](https://github.com/bzeiss/xfm2-pcbs/wiki) before consdering to use this._
+
 This PCB is designed to offer most of the functionality that the device offers, e.g. control voltage, and it adds some additional functionality like the following:
 - midi out and midi thru. Midi thru is realized through the circuit, not through the fpga as xfm2, unlike xva1, does not have a midi thru pin. Midi out and midi through are going through schmitt-trigger for a clean signal.
 - LEDs for midi in, midi out, led audio, led clip. midi in and midi out leds are realized through the circuit, not through the fpga pins.
