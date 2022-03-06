@@ -20,7 +20,7 @@ This PCB is designed to offer most of the functionality that the device offers, 
 
 ### Schematic, Layout and Gerbers
 
-As the v1.3x is done, but not yet tested, I have removed the links to the gerber and schematic until it is tested. Unfortunately, I have needed a few iterations to get this right.
+v1.34 is done, tested and works pretty well, but has one or two quirks that I still want to fix. I have ordered v1.40 with JLCPCB assembly files (as far as it is possible for them). If this one works well, I'll add the build instructions.
 
 ### Bill of Materials
 ### Build instructions
