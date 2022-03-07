@@ -9,7 +9,7 @@ This PCB is designed to offer most of the functionality that the device offers, 
 - Control voltage that is regulated down to 3.3V for the Cmod A7 via the MCP6004 op-amp. The A100 connector must be used in order for the control voltage pins to work.
 - The board uses the H11L1 opto-coupler instead of the 4N36 of the original circuit. In some occasions, I have experienced hanging notes with the 4N36. The signal seems to be more clean through a schmitt-trigger.
 - Buffers and logic level conversion for 3.3v and 5v TX/RX UART breakout pins
-- On-board USB-to-UART IC with a USC-C connector for serial usage when the A100 connector is used (you must not use the fpga micro-usb connector in this case)
+- On-board USB-to-UART IC with a USB-C connector for serial usage when the A100 connector is used (you must not use the fpga micro-usb connector in this case)
 
 ### Images
 
