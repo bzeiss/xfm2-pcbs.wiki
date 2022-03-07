@@ -14,7 +14,7 @@ This PCB is designed to offer most of the functionality that the device offers, 
 ### Images
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/884834/157094397-b1eb91b8-6644-45a2-814e-6a23832ef2fb.jpg" width="750">
+  <img src="https://user-images.githubusercontent.com/884834/157094397-b1eb91b8-6644-45a2-814e-6a23832ef2fb.jpg" width="850">
 </p>
 
 ### Important notes
