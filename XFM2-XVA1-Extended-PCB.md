@@ -1,4 +1,7 @@
-**Work in Progress**
+**Work in Progress, do not use yet. The power circuit needs a redesign.**
+
+***
+
 
 _Please read the [disclaimer](https://github.com/bzeiss/xfm2-pcbs/wiki) before consdering to use this._
 
