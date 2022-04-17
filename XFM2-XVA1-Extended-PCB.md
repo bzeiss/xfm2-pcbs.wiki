@@ -32,5 +32,39 @@ The following notes are important to avoid misunderstandings and wrong expectati
 * [Gerber](https://github.com/bzeiss/xfm2-pcbs/raw/main/extended/gerber/xfm2_xva1_extended_board_v1.40.zip)
 
 ### Bill of Materials
+
+I have split this part into two sections:
+* The [first section](https://github.com/bzeiss/xfm2-pcbs/blob/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-bom.csv) is comprised of the components that can be assembled by jlcpcb with their lcsc.com component numbers.
+* The components in the following table denote the components that need to be soldered by hand based on the board preassembled by jlcpcb. If you want to solder this board completely by hand, you'll have to consider both parts, i.e., the BOM linked above (first section) and the table below.
+
+The following table contains LCSC component numbers where available or otherwise, the components are linked to examples at other dealers.
+
+| Quantity      | Comment                 |Label     |LCSC    |
+| ------------- | ------------------------|----------|--------|
+| 2             | 74LVC1G07QSE-7          |IC1,IC2   |C507244 |
+| 3             | Midi In, Out, Thru      |J1,J3,J4  |        |
+| 1             | USB4105-GF-A            |J10       |        |
+|               | Pin Breakout 2x10       |J2        |        |
+| 1             | Conn_Coaxial            |J5        |        |
+| 1             | Jack-DC                 |J6        |        |
+|               | A-100_Bus_Connector 2x8 |J7        |        |
+| 1             | AudioJack2              |J8,J9     |        |
+| 1             | CY7C65213-28PVXI        |U10       |C134181 |
+| 1             | CmodA7-35T              |U2        |        |
+| 1             | 24LC10                  |U3        |C1348777|
+| 1             | UDA1334A                |U4        |        |
+| 1             | MCP6004                 |U8        |C7378   |
+
+
+
 ### Build instructions
+
+In the Gerber directory, there are three relevant files:
+* The [Gerber ZIP](https://github.com/bzeiss/xfm2-pcbs/raw/main/extended/gerber/xfm2_xva1_extended_board_v1.40.zip)
+* The [BOM File](https://raw.githubusercontent.com/bzeiss/xfm2-pcbs/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-bom.csv)
+* The [CPL File](https://raw.githubusercontent.com/bzeiss/xfm2-pcbs/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-pos.csv)
+
+I highly recommend to get this board preassembled as it is a bit of work to solder all the components by hand. You will notice that the assembly instructions do not cover all SMD components. This is because at the time of creation of this board, not all components were available at lcsc.com for assembly.
+
 ### Where can I get this?
+The project is open-source and DIY. You can therefore build your own and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I may build one on demand if I have the time.
