@@ -37,23 +37,23 @@ I have split this part into two sections:
 * The [first section](https://github.com/bzeiss/xfm2-pcbs/blob/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-bom.csv) is comprised of the components that can be assembled by jlcpcb with their lcsc.com component numbers.
 * The components in the following table denote the components that need to be soldered by hand based on the board preassembled by jlcpcb. If you want to solder this board completely by hand, you'll have to consider both parts, i.e., the BOM linked above (first section) and the table below.
 
-The following table contains LCSC component numbers where available or otherwise, the components are linked to examples at other dealers.
+The following table contains LCSC component numbers where available or otherwise, the components are linked to examples at other dealers. Please note that I tried to reconstruct what I have bought as good as I could. I cannot guarantee at this point that there might be mistakes in the provided examples.
 
 | Quantity      | Comment                 |Label     |LCSC    |
 | ------------- | ------------------------|----------|--------|
-| 2             | 74LVC1G07QSE-7          |IC1,IC2   |C507244 |
-| 3             | Midi In, Out, Thru      |J1,J3,J4  |        |
-| 1             | USB4105-GF-A            |J10       |        |
-|               | Pin Breakout 2x10       |J2        |        |
-| 1             | Conn_Coaxial            |J5        |        |
-| 1             | Jack-DC                 |J6        |        |
-|               | A-100_Bus_Connector 2x8 |J7        |        |
-| 1             | AudioJack2              |J8,J9     |        |
-| 1             | CY7C65213-28PVXI        |U10       |C134181 |
-| 1             | CmodA7-35T              |U2        |        |
-| 1             | 24LC10                  |U3        |C1348777|
-| 1             | UDA1334A                |U4        |        |
-| 1             | MCP6004                 |U8        |C7378   |
+| 2             | [74LVC1G07QSE-7](https://www.mouser.com/ProductDetail/Diodes-Incorporated/74LVC1G07QW5-7) |IC1,IC2   |C507244 |
+| 3             | [Midi In, Out, Thru](https://www.reichelt.de/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html)      |J1,J3,J4  |        |
+| 1             | [USB4105-GF-A](https://www.mouser.com/ProductDetail/GCT/USB4105-GF-A-120)            |J10       |        |
+|               | [Pin Breakout 2x10,2.54mm](https://www.reichelt.de/de/en/box-connector-20-pin-straight-wsl-20g-p22825.html)       |J2        |        |
+| 1             | [Conn_Coaxial](https://www.mouser.de/ProductDetail/806-KLPX-0848A-2-Y)            |J5        |        |
+| 1             | Jack-DC                     |J6        |        |
+|               | [A-100_Bus_Connector 2x8,2.54mm](https://www.mouser.de/ProductDetail/3M-Electronic-Solutions-Division/30316-6002HB) |J7        |        |
+| 1             | [AudioJack2](https://www.aliexpress.com/item/32833387475.html)              |J8,J9     |        |
+| 1             | [CY7C65213-28PVXI](https://www.mouser.de/ProductDetail/Cypress-Semiconductor/CY7C65213-28PVXIT)        |U10       |C134181 |
+| 1             | [CmodA7-35T](https://www.mouser.de/ProductDetail/Digilent/410-328-35)              |U2        |        |
+| 1             | [24LC10](https://www.reichelt.de/de/en/eeprom-serial-1024kb-so-8-24lc1025-i-sm-p96571.html)                  |U3        |C1348777|
+| 1             | [UDA1334A](https://www.mouser.de/ProductDetail/Adafruit/3678)                |U4        |        |
+| 1             | [MCP6004](https://www.reichelt.de/de/en/operational-amplifier-4x-1-mhz-0-6-v-s-1-8-v--6-v-so-14-mcp-6004-i-sl-p90095.html)                 |U8        |C7378   |
 
 
 
