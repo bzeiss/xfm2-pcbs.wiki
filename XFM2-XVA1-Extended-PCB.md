@@ -66,5 +66,9 @@ In the Gerber directory, there are three relevant files:
 
 I highly recommend to get this board preassembled as it is a bit of work to solder all the components by hand. You will notice that the assembly instructions do not cover all SMD components. This is because at the time of creation of this board, not all components were available at lcsc.com for assembly.
 
+* Start with the EEPROM U3 first. After that you can already try to program the CMOD A7 through it's direct micro-usb connector.
+* Continue with the flattest components first, i.e., IC1, IC2, J10, U10, U8.
+* Solder the through hole components last.
+
 ### Where can I get this?
 The project is open-source and DIY. You can therefore build your own and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I may build one on demand if I have the time.
