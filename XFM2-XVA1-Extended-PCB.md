@@ -9,6 +9,8 @@ This DIY PCB is designed to offer most of the functionality that the device offe
 - Buffers and logic level conversion for 3.3v and 5v TX/RX UART breakout pins
 - On-board USB-to-UART IC with a USB-C connector for serial usage when the A100 connector is used (you must not use the fpga micro-usb connector in this case)
 
+Let me know if you have any questions.
+
 ### Images
 
 <p float="left">
