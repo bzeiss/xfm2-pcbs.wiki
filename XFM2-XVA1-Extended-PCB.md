@@ -74,6 +74,7 @@ I highly recommend to get this board preassembled as it is a bit of work to sold
 * Start with the EEPROM U3 first. After that you can already try to program the CMOD A7 through it's direct micro-usb connector.
 * Continue with the flattest components first, i.e., IC1, IC2, J10, U10, U8.
 * Solder the through hole components last.
+* The Cypress USB-to-UART IC must be programmed using the [USB Serial Configuration utility](https://www.infineon.com/cms/en/design-support/tools/sdk/usb-controllers-sdk/usb-serial-software-development-kit/). You can download the necessary USB-Serial Software Development Kit from [Infineon](https://www.infineon.com/cms/en/design-support/tools/sdk/usb-controllers-sdk/usb-serial-software-development-kit/). This is also how you get the necessary Windows driver for the IC. You can find the file to be programmed [here](https://github.com/bzeiss/xfm2-pcbs/blob/main/extended/usb-uart/xfm2_xva_extended_board.cyusb?raw=true).
 
 ### Where can I get this?
 The project is open-source and DIY. You can therefore build your own and even sell them if you want. If you don't want to build one for yourself and are located in the EU, you are welcome to contact me. I may build one on demand if I have the time.
