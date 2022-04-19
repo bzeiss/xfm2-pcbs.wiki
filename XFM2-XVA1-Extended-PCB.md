@@ -69,7 +69,7 @@ In the Gerber directory, there are three relevant files:
 * The [BOM File](https://raw.githubusercontent.com/bzeiss/xfm2-pcbs/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-bom.csv)
 * The [CPL File](https://raw.githubusercontent.com/bzeiss/xfm2-pcbs/main/extended/gerber/xfm2_xva1_extended_board_v1.40-top-pos.csv)
 
-I highly recommend to get this board preassembled as it is a bit of work to solder all the components by hand. You will notice that the assembly instructions do not cover all SMD components. This is because at the time of creation of this board, not all components were available at lcsc.com for assembly.
+I highly recommend to get this board preassembled as it is a bit of work to solder all the components by hand. You will notice that the assembly instructions do not cover all SMD components. This is because at the time of creation of this board, not all components were available at lcsc.com for assembly. So you will need to have some SMD soldering practice. Some of the remaining SMD components, especially the Cypress IC (U10), the logic level converters (IC1,IC2) and the USB-C connector (J10) might be challenging to solder without a microscope.
 
 * Start with the EEPROM U3 first. After that you can already try to program the CMOD A7 through it's direct micro-usb connector.
 * Continue with the flattest components first, i.e., IC1, IC2, J10, U10, U8.
