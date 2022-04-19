@@ -49,7 +49,7 @@ The following table contains LCSC component numbers where available or otherwise
 | 1             | [USB4105-GF-A](https://www.mouser.com/ProductDetail/GCT/USB4105-GF-A-120)            |J10       |        | |
 | 1             | [Pin Breakout 2x10, 2.54mm](https://www.reichelt.de/de/en/box-connector-20-pin-straight-wsl-20g-p22825.html)       |J2        |        | |
 | 1             | [Conn_Coaxial](https://www.mouser.de/ProductDetail/806-KLPX-0848A-2-Y)            |J5        |        | |
-| 1             | Jack-DC                     |J6        |        | |
+| 1             | [Jack-DC](https://www.reichelt.de/de/en/dc-socket-flat-contacts-2-1mm-90--dc-bu21-90-p183502.html)                     |J6        |        | |
 | 1             | [A-100_Bus_Connector 2x8, 2.54mm](https://www.mouser.de/ProductDetail/3M-Electronic-Solutions-Division/30316-6002HB) |J7        |         ||
 | 2             | [AudioJack2](https://www.aliexpress.com/item/32833387475.html)              |J8,J9     |        | |
 | 1             | [CY7C65213-28PVXI](https://www.mouser.de/ProductDetail/Cypress-Semiconductor/CY7C65213-28PVXIT)        |U10       |C134181 | |
