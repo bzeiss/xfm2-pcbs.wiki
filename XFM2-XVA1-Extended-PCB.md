@@ -51,7 +51,7 @@ The following table contains LCSC component numbers where available or otherwise
 | 1             | [Conn_Coaxial](https://www.mouser.de/ProductDetail/806-KLPX-0848A-2-Y)            |J5        |        | |
 | 1             | Jack-DC                     |J6        |        | |
 | 1             | [A-100_Bus_Connector 2x8, 2.54mm](https://www.mouser.de/ProductDetail/3M-Electronic-Solutions-Division/30316-6002HB) |J7        |         ||
-| 1             | [AudioJack2](https://www.aliexpress.com/item/32833387475.html)              |J8,J9     |        | |
+| 2             | [AudioJack2](https://www.aliexpress.com/item/32833387475.html)              |J8,J9     |        | |
 | 1             | [CY7C65213-28PVXI](https://www.mouser.de/ProductDetail/Cypress-Semiconductor/CY7C65213-28PVXIT)        |U10       |C134181 | |
 | 1             | [CmodA7-35T](https://www.mouser.de/ProductDetail/Digilent/410-328-35)              |U2        |        | |
 | 1             | [24LC10](https://www.reichelt.de/de/en/eeprom-serial-1024kb-so-8-24lc1025-i-sm-p96571.html)                  |U3        |C1348777| |
