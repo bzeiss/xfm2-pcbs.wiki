@@ -44,18 +44,18 @@ The following table contains LCSC component numbers where available or otherwise
 
 | Quantity      | Component               |Label     |LCSC    | Comment |
 | ------------- | ------------------------|----------|--------|---------|
-| 2             | [74LVC1G07QSE-7](https://www.mouser.com/ProductDetail/Diodes-Incorporated/74LVC1G07QW5-7) |IC1,IC2   |C507244 | |
+| 2             | [74LVC1G07QSE-7](https://www.mouser.com/ProductDetail/621-74LVC1G07QW5-7) |IC1,IC2   |C507244 | |
 | 3             | [Midi In, Out, Thru](https://www.reichelt.de/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html)      |J1,J3,J4  |        | |
-| 1             | [USB4105-GF-A](https://www.mouser.com/ProductDetail/GCT/USB4105-GF-A-120)            |J10       |        | |
+| 1             | [USB4105-GF-A](https://www.mouser.com/ProductDetail/640-USB4105-GF-A-120)            |J10       |        | |
 | 1             | [Pin Breakout 2x10, 2.54mm](https://www.reichelt.de/de/en/box-connector-20-pin-straight-wsl-20g-p22825.html)       |J2        |        | |
-| 1             | [Conn_Coaxial](https://www.mouser.de/ProductDetail/806-KLPX-0848A-2-Y)            |J5        |        | |
+| 1             | [Conn_Coaxial](https://www.mouser.com/ProductDetail/806-KLPX-0848A-2-Y)            |J5        |        | |
 | 1             | [Jack-DC](https://www.reichelt.de/de/en/dc-socket-flat-contacts-2-1mm-90--dc-bu21-90-p183502.html)                     |J6        |        | |
-| 1             | [A-100_Bus_Connector 2x8, 2.54mm](https://www.mouser.de/ProductDetail/3M-Electronic-Solutions-Division/30316-6002HB) |J7        |         ||
+| 1             | [A-100_Bus_Connector 2x8, 2.54mm](https://www.mouser.com/ProductDetail/517-30316-6002) |J7        |         ||
 | 2             | [AudioJack2](https://www.aliexpress.com/item/32833387475.html)              |J8,J9     |        | |
-| 1             | [CY7C65213-28PVXI](https://www.mouser.de/ProductDetail/Cypress-Semiconductor/CY7C65213-28PVXIT)        |U10       |C134181 | |
-| 1             | [CmodA7-35T](https://www.mouser.de/ProductDetail/Digilent/410-328-35)              |U2        |        | |
+| 1             | [CY7C65213-28PVXI](https://www.mouser.com/ProductDetail/727-CY7C6521328PVXIT)        |U10       |C134181 | |
+| 1             | [CmodA7-35T](https://www.mouser.com/ProductDetail/424-410-328-35)              |U2        |        | |
 | 1             | [24LC10](https://www.reichelt.de/de/en/eeprom-serial-1024kb-so-8-24lc1025-i-sm-p96571.html)                  |U3        |C1348777| |
-| 1             | [UDA1334A](https://www.mouser.de/ProductDetail/Adafruit/3678)                |U4        |        | |
+| 1             | [UDA1334A](https://www.mouser.com/ProductDetail/485-3678)                |U4        |        | |
 | 1             | [MCP6004](https://www.reichelt.de/de/en/operational-amplifier-4x-1-mhz-0-6-v-s-1-8-v--6-v-so-14-mcp-6004-i-sl-p90095.html)                 |U8        |C7378   | |
 | 2             | [Heatsinks for the power regulator](https://www.amazon.de/gp/product/B095WQQSFM/ref=ppx_yo_dt_b_asin_title_o05_s00)                 |         |   | These don't fit perfectly, but well enough |
 | 1             | [2.54mm pin sockets for CMOD A7-35t and the UDA1334A](https://www.reichelt.de/de/en/socket-50-pin-straight-2-54-pitch-h-7-0-mm-bl-1x50g7-2-54-p180556.html)                 |         |   | you can get 2.54 sockets a lot cheaper than this |
