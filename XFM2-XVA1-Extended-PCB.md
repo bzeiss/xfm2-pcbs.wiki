@@ -58,7 +58,7 @@ The following table contains LCSC component numbers where available or otherwise
 | 1             | [UDA1334A](https://www.mouser.de/ProductDetail/Adafruit/3678)                |U4        |        | |
 | 1             | [MCP6004](https://www.reichelt.de/de/en/operational-amplifier-4x-1-mhz-0-6-v-s-1-8-v--6-v-so-14-mcp-6004-i-sl-p90095.html)                 |U8        |C7378   | |
 | 2             | [Heatsinks for the power regulator](https://www.amazon.de/gp/product/B095WQQSFM/ref=ppx_yo_dt_b_asin_title_o05_s00)                 |         |   | These don't fit perfectly, but well enough |
-| 1             | [2.54mm pin sockets](https://www.reichelt.de/de/en/socket-50-pin-straight-2-54-pitch-h-7-0-mm-bl-1x50g7-2-54-p180556.html)                 |         |   | you can get 2.54 sockets a lot cheaper than this |
+| 1             | [2.54mm pin sockets for CMOD A7-35t and the UDA1334A](https://www.reichelt.de/de/en/socket-50-pin-straight-2-54-pitch-h-7-0-mm-bl-1x50g7-2-54-p180556.html)                 |         |   | you can get 2.54 sockets a lot cheaper than this |
 
 
 
