@@ -42,7 +42,7 @@ I have split this part into two sections:
 
 The following table contains LCSC component numbers where available or otherwise, the components are linked to examples at other dealers. Please note that I tried to reconstruct what I have bought as good as I could. I cannot guarantee at this point that there might be mistakes in the provided examples.
 
-| Quantity      | Comment                 |Label     |LCSC    | Comment |
+| Quantity      | Component               |Label     |LCSC    | Comment |
 | ------------- | ------------------------|----------|--------|---------|
 | 2             | [74LVC1G07QSE-7](https://www.mouser.com/ProductDetail/Diodes-Incorporated/74LVC1G07QW5-7) |IC1,IC2   |C507244 | |
 | 3             | [Midi In, Out, Thru](https://www.reichelt.de/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html)      |J1,J3,J4  |        | |
